@@ -30,7 +30,7 @@ class HealthResponse(BaseModel):
     """Health for the API"""
     status:str="Healthy"
     environment:str
-    version:str="1.1.0"
+    version:str="1.2.0"
     checks:dict={}
 
 class MetricsResponse(BaseModel):
